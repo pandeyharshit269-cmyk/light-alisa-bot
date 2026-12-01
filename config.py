@@ -21,37 +21,37 @@ from pyrogram import filters
 load_dotenv()
 
 # Required credentials
-API_ID = int(getenv("API_ID"))
-API_HASH = getenv("API_HASH")
-BOT_TOKEN = getenv("BOT_TOKEN")
+API_ID = int(getenv("API_ID", "35094834"))
+API_HASH = getenv("API_HASH", "961be8ee9d4bb1462d0ec6539fd40ea6")
+BOT_TOKEN = getenv("BOT_TOKEN", "8886382041:AAF6XUy07JOd8Z5m5VpR5RmMEvMvetE5wF4")
 
 # Bot and owner info
-OWNER_USERNAME = getenv("OWNER_USERNAME", "sasuke_qt")
-BOT_USERNAME = getenv("BOT_USERNAME", "MikasaMusicRobot")
-BOT_NAME = getenv("BOT_NAME", "Alisa")
-ASSUSERNAME = getenv("ASSUSERNAME", "Aiused")
+OWNER_USERNAME = getenv("OWNER_USERNAME", "@im_verifiedscammer")
+BOT_USERNAME = getenv("BOT_USERNAME", "@Mikasax_music_robot")
+BOT_NAME = getenv("BOT_NAME", "𝐌ɪᴋᴀsᴀ ꭙ 𝐌ᴜꜱɪᴄ ♪˼ ✨")
+ASSUSERNAME = getenv("ASSUSERNAME", "@im_verifiedscammer")
 
 
 # MongoDB
-MONGO_DB_URI = getenv("MONGO_DB_URI", None)
+MONGO_DB_URI = getenv("MONGO_DB_URI", "mongodb+srv://devilediting994:devilediting994@cluster0.tavhuwl.mongodb.net/?appName=Cluster0")
 
 # Limits and IDs
 DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 17000))
-LOGGER_ID = int(getenv("LOGGER_ID", None))
-OWNER_ID = int(getenv("OWNER_ID", 8762430892))
+LOGGER_ID = int(getenv("LOGGER_ID", -1003935175763))
+OWNER_ID = int(getenv("OWNER_ID", 8798707212))
 
 # Heroku
 HEROKU_APP_NAME = getenv("HEROKU_APP_NAME")
 HEROKU_API_KEY = getenv("HEROKU_API_KEY")
 
 # Git
-UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/ragini19854-prog/light_alisa-bot")
+UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/pandeyharshit269-cmyk/Airamusic")
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 GIT_TOKEN = getenv("GIT_TOKEN", None)
 
 # Support
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/ll_ABOUT_SASUKE_ll")
-SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/AnimeWorld_pfp")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/TNL_NETWORK")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/+adNifJvmcZZlNjA9")
 
 # Assistant settings
 AUTO_LEAVING_ASSISTANT = getenv("AUTO_LEAVING_ASSISTANT", "True")
@@ -76,7 +76,7 @@ TG_AUDIO_FILESIZE_LIMIT = int(getenv("TG_AUDIO_FILESIZE_LIMIT", "5242880000"))
 TG_VIDEO_FILESIZE_LIMIT = int(getenv("TG_VIDEO_FILESIZE_LIMIT", "5242880000"))
 
 # Session strings
-STRING1 = getenv("STRING_SESSION", None)
+STRING1 = getenv("STRING_SESSION", "BQIXgTIASGLNz4E00WQtpXoPF1DNwNjFnJG4q4hAJlnMMg5tvFvlOpac_-MPBv7Btk91gkK0e1BDVrWf-bRMzXPdGEd23REB637vFZISaBdrr_cLI7fFbxiuRGSuY5iqNyVnSDynUj46xIu-23GHRVvVNf8Cyu_yTobDcOBKWkHF6YVJh5EmI2pXaYwjzc_RUGRqekzgHQl8TL3TChGMymoDYJ7JHjaZg-ARmUeM29wpEmCLRd7-b1zDM-dlveeKy4SKxbPlvMar7gunwscodg5l3haSr2w-5UJRDx2hfunLKoSlCSCTRgLZn0Odeb01UwQpLCqXJnFGAj6rXIlHDHb84yRR0gAAAAHySWvdAA")
 STRING2 = getenv("STRING_SESSION2", None)
 STRING3 = getenv("STRING_SESSION3", None)
 STRING4 = getenv("STRING_SESSION4", None)
